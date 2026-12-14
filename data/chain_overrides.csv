@@ -1,0 +1,2 @@
+pdb,chain_a,chain_b,use_a,use_b,reason
+1cho,E,I,"E,F,G",I,"The 1997 entry had the enzyme as one chain E; the current PDB file splits it into E, F, G"

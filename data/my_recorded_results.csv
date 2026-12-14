@@ -1,0 +1,11 @@
+pdb,chain_a,chain_b,my_hb,my_sb,my_sb_residue_pairs,source
+1isu,A,B,0,0,,own code; PDB2PQR hydrogens; theta+distance criteria (before phi/gamma)
+1lys,A,B,1,0,,same
+1aal,A,B,2,0,,same
+1dhj,A,B,5,0,,same
+1trz,B,D,7,1,,same
+1cho,E,I,9,1,,same (enzyme side E+F+G)
+1gd1,P,Q,13,6,,same
+1cpc,A,K,13,7,,same
+1nsc,A,B,22,5,,same
+1gma,A,B,26,2,,same
