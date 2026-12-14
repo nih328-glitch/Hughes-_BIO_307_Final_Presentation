@@ -1,0 +1,44 @@
+2026-12-11 14:21:36,287 INFO:main.py:265:print_splash_screen:PDB2PQR v3.8.0: biomolecular structure conversion software.
+2026-12-11 14:21:36,287 INFO:main.py:267:print_splash_screen:Please cite:  Jurrus E, et al.  Improvements to the APBS biomolecular solvation software suite.  Protein Sci 27 112-128 (2018).
+2026-12-11 14:21:36,288 INFO:main.py:267:print_splash_screen:Please cite:  Dolinsky TJ, et al.  PDB2PQR: expanding and upgrading automated preparation of biomolecular structures for molecular simulations. Nucleic Acids Res 35 W522-W525 (2007).
+2026-12-11 14:21:36,288 INFO:main.py:808:main_driver:Checking and transforming input arguments.
+2026-12-11 14:21:36,289 INFO:main.py:812:main_driver:Loading topology files.
+2026-12-11 14:21:36,345 INFO:main.py:814:main_driver:Loading molecule: t.pdb
+2026-12-11 14:21:36,356 INFO:main.py:819:main_driver:Setting up molecule.
+2026-12-11 14:21:36,367 INFO:main.py:451:setup_molecule:Created biomolecule object with 226 residues and 1890 atoms.
+2026-12-11 14:21:36,367 WARNING:main.py:461:setup_molecule:Multiple occupancies found: N in VAL C 21.
+2026-12-11 14:21:36,368 WARNING:main.py:461:setup_molecule:Multiple occupancies found: CA in VAL C 21.
+2026-12-11 14:21:36,368 WARNING:main.py:461:setup_molecule:Multiple occupancies found: C in VAL C 21.
+2026-12-11 14:21:36,368 WARNING:main.py:461:setup_molecule:Multiple occupancies found: O in VAL C 21.
+2026-12-11 14:21:36,368 WARNING:main.py:461:setup_molecule:Multiple occupancies found: CB in VAL C 21.
+2026-12-11 14:21:36,368 WARNING:main.py:461:setup_molecule:Multiple occupancies found: CG1 in VAL C 21.
+2026-12-11 14:21:36,368 WARNING:main.py:461:setup_molecule:Multiple occupancies found: CG2 in VAL C 21.
+2026-12-11 14:21:36,368 WARNING:main.py:461:setup_molecule:Multiple occupancies found: CD1 in VAL C 21.
+2026-12-11 14:21:36,369 WARNING:main.py:467:setup_molecule:Multiple occupancies found in VAL C 21. At least one of the instances is being ignored.
+2026-12-11 14:21:36,369 WARNING:main.py:461:setup_molecule:Multiple occupancies found: CG in GLN C 60.
+2026-12-11 14:21:36,369 WARNING:main.py:461:setup_molecule:Multiple occupancies found: CD in GLN C 60.
+2026-12-11 14:21:36,369 WARNING:main.py:461:setup_molecule:Multiple occupancies found: OE1 in GLN C 60.
+2026-12-11 14:21:36,369 WARNING:main.py:461:setup_molecule:Multiple occupancies found: NE2 in GLN C 60.
+2026-12-11 14:21:36,369 WARNING:main.py:467:setup_molecule:Multiple occupancies found in GLN C 60. At least one of the instances is being ignored.
+2026-12-11 14:21:36,370 WARNING:main.py:461:setup_molecule:Multiple occupancies found: CG in GLU C 72.
+2026-12-11 14:21:36,370 WARNING:main.py:461:setup_molecule:Multiple occupancies found: CD in GLU C 72.
+2026-12-11 14:21:36,370 WARNING:main.py:461:setup_molecule:Multiple occupancies found: OE1 in GLU C 72.
+2026-12-11 14:21:36,370 WARNING:main.py:461:setup_molecule:Multiple occupancies found: OE2 in GLU C 72.
+2026-12-11 14:21:36,370 WARNING:main.py:467:setup_molecule:Multiple occupancies found in GLU C 72. At least one of the instances is being ignored.
+2026-12-11 14:21:36,371 WARNING:main.py:461:setup_molecule:Multiple occupancies found: N in VAL D 21.
+2026-12-11 14:21:36,371 WARNING:main.py:461:setup_molecule:Multiple occupancies found: CA in VAL D 21.
+2026-12-11 14:21:36,371 WARNING:main.py:461:setup_molecule:Multiple occupancies found: C in VAL D 21.
+2026-12-11 14:21:36,371 WARNING:main.py:461:setup_molecule:Multiple occupancies found: O in VAL D 21.
+2026-12-11 14:21:36,371 WARNING:main.py:461:setup_molecule:Multiple occupancies found: CB in VAL D 21.
+2026-12-11 14:21:36,372 WARNING:main.py:461:setup_molecule:Multiple occupancies found: CG1 in VAL D 21.
+2026-12-11 14:21:36,372 WARNING:main.py:461:setup_molecule:Multiple occupancies found: CG2 in VAL D 21.
+2026-12-11 14:21:36,372 WARNING:main.py:461:setup_molecule:Multiple occupancies found: CD1 in VAL D 21.
+2026-12-11 14:21:36,372 WARNING:main.py:467:setup_molecule:Multiple occupancies found in VAL D 21. At least one of the instances is being ignored.
+2026-12-11 14:21:36,372 INFO:main.py:823:main_driver:Setting termini states for biomolecule chains.
+2026-12-11 14:21:36,387 INFO:main.py:652:non_trivial:Loading forcefield.
+2026-12-11 14:21:36,397 INFO:main.py:656:non_trivial:Loading hydrogen topology definitions.
+2026-12-11 14:21:36,402 INFO:main.py:502:is_repairable:This biomolecule is clean.  No repair needed.
+2026-12-11 14:21:36,402 INFO:main.py:671:non_trivial:Updating disulfide bridges.
+2026-12-11 14:21:36,403 INFO:main.py:674:non_trivial:Debumping biomolecule.
+2026-12-11 14:21:36,470 CRITICAL:main.py:849:main_driver:Unable to debump biomolecule. Biomolecular structure is incomplete:  Found gap in biomolecule structure for atom ATOM    181  CD1 VAL    21      24.944  43.192  50.575  0.0000 0.0000
+2026-12-11 14:21:36,470 CRITICAL:main.py:850:main_driver:Giving up.

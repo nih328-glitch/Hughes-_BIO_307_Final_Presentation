@@ -1,0 +1,61 @@
+2026-12-11 18:12:09,287 INFO:main.py:265:print_splash_screen:PDB2PQR v3.8.0: biomolecular structure conversion software.
+2026-12-11 18:12:09,287 INFO:main.py:267:print_splash_screen:Please cite:  Jurrus E, et al.  Improvements to the APBS biomolecular solvation software suite.  Protein Sci 27 112-128 (2018).
+2026-12-11 18:12:09,288 INFO:main.py:267:print_splash_screen:Please cite:  Dolinsky TJ, et al.  PDB2PQR: expanding and upgrading automated preparation of biomolecular structures for molecular simulations. Nucleic Acids Res 35 W522-W525 (2007).
+2026-12-11 18:12:09,288 INFO:main.py:808:main_driver:Checking and transforming input arguments.
+2026-12-11 18:12:09,290 INFO:main.py:812:main_driver:Loading topology files.
+2026-12-11 18:12:09,355 INFO:main.py:814:main_driver:Loading molecule: one_clean.pdb
+2026-12-11 18:12:09,365 INFO:main.py:819:main_driver:Setting up molecule.
+2026-12-11 18:12:09,373 INFO:main.py:451:setup_molecule:Created biomolecule object with 229 residues and 1784 atoms.
+2026-12-11 18:12:09,374 INFO:main.py:823:main_driver:Setting termini states for biomolecule chains.
+2026-12-11 18:12:09,381 INFO:main.py:652:non_trivial:Loading forcefield.
+2026-12-11 18:12:09,390 INFO:main.py:656:non_trivial:Loading hydrogen topology definitions.
+2026-12-11 18:12:09,393 WARNING:biomolecule.py:163:num_missing_heavy:Missing atom CA in residue GLY D 48
+2026-12-11 18:12:09,394 WARNING:biomolecule.py:163:num_missing_heavy:Missing atom C in residue GLY D 48
+2026-12-11 18:12:09,394 WARNING:biomolecule.py:163:num_missing_heavy:Missing atom O in residue GLY D 48
+2026-12-11 18:12:09,394 WARNING:biomolecule.py:163:num_missing_heavy:Missing atom OXT in residue GLY D 48
+2026-12-11 18:12:09,395 WARNING:biomolecule.py:163:num_missing_heavy:Missing atom CA in residue GLY D 48
+2026-12-11 18:12:09,396 WARNING:biomolecule.py:163:num_missing_heavy:Missing atom C in residue GLY D 48
+2026-12-11 18:12:09,396 WARNING:biomolecule.py:163:num_missing_heavy:Missing atom O in residue GLY D 48
+2026-12-11 18:12:09,396 WARNING:biomolecule.py:163:num_missing_heavy:Missing atom OXT in residue GLY D 48
+2026-12-11 18:12:09,396 INFO:main.py:666:non_trivial:Attempting to repair 4 missing atoms in biomolecule.
+2026-12-11 18:12:09,397 WARNING:biomolecule.py:163:num_missing_heavy:Missing atom CA in residue GLY D 48
+2026-12-11 18:12:09,397 WARNING:biomolecule.py:163:num_missing_heavy:Missing atom C in residue GLY D 48
+2026-12-11 18:12:09,398 WARNING:biomolecule.py:163:num_missing_heavy:Missing atom O in residue GLY D 48
+2026-12-11 18:12:09,398 WARNING:biomolecule.py:163:num_missing_heavy:Missing atom OXT in residue GLY D 48
+2026-12-11 18:12:09,399 CRITICAL:main.py:849:main_driver:Too few atoms present to reconstruct or cap residue GLY D 48 in structure! This error is generally caused by missing backbone atoms in this biomolecule; you must use an external program to complete gaps in the biomolecule backbone. Heavy atoms missing from GLY D 48:  C O OXT CA
+2026-12-11 18:12:09,399 CRITICAL:main.py:850:main_driver:Giving up.
+2026-12-11 21:02:32,844 INFO:main.py:265:print_splash_screen:PDB2PQR v3.8.0: biomolecular structure conversion software.
+2026-12-11 21:02:32,846 INFO:main.py:267:print_splash_screen:Please cite:  Jurrus E, et al.  Improvements to the APBS biomolecular solvation software suite.  Protein Sci 27 112-128 (2018).
+2026-12-11 21:02:32,846 INFO:main.py:267:print_splash_screen:Please cite:  Dolinsky TJ, et al.  PDB2PQR: expanding and upgrading automated preparation of biomolecular structures for molecular simulations. Nucleic Acids Res 35 W522-W525 (2007).
+2026-12-11 21:02:32,846 INFO:main.py:808:main_driver:Checking and transforming input arguments.
+2026-12-11 21:02:32,847 INFO:main.py:812:main_driver:Loading topology files.
+2026-12-11 21:02:32,941 INFO:main.py:814:main_driver:Loading molecule: one_clean2.pdb
+2026-12-11 21:06:02,131 INFO:main.py:265:print_splash_screen:PDB2PQR v3.8.0: biomolecular structure conversion software.
+2026-12-11 21:06:02,132 INFO:main.py:267:print_splash_screen:Please cite:  Jurrus E, et al.  Improvements to the APBS biomolecular solvation software suite.  Protein Sci 27 112-128 (2018).
+2026-12-11 21:06:02,132 INFO:main.py:267:print_splash_screen:Please cite:  Dolinsky TJ, et al.  PDB2PQR: expanding and upgrading automated preparation of biomolecular structures for molecular simulations. Nucleic Acids Res 35 W522-W525 (2007).
+2026-12-11 21:06:02,132 INFO:main.py:808:main_driver:Checking and transforming input arguments.
+2026-12-11 21:06:02,133 INFO:main.py:812:main_driver:Loading topology files.
+2026-12-11 21:06:02,213 INFO:main.py:814:main_driver:Loading molecule: one_clean2.pdb
+2026-12-11 21:06:02,232 INFO:main.py:819:main_driver:Setting up molecule.
+2026-12-11 21:06:02,250 INFO:main.py:451:setup_molecule:Created biomolecule object with 228 residues and 1783 atoms.
+2026-12-11 21:06:02,250 INFO:main.py:823:main_driver:Setting termini states for biomolecule chains.
+2026-12-11 21:06:02,374 INFO:main.py:652:non_trivial:Loading forcefield.
+2026-12-11 21:06:02,385 INFO:main.py:656:non_trivial:Loading hydrogen topology definitions.
+2026-12-11 21:06:02,390 WARNING:biomolecule.py:163:num_missing_heavy:Missing atom OXT in residue SER D 47
+2026-12-11 21:06:02,392 WARNING:biomolecule.py:163:num_missing_heavy:Missing atom OXT in residue SER D 47
+2026-12-11 21:06:02,393 INFO:main.py:666:non_trivial:Attempting to repair 1 missing atoms in biomolecule.
+2026-12-11 21:06:02,394 WARNING:biomolecule.py:163:num_missing_heavy:Missing atom OXT in residue SER D 47
+2026-12-11 21:06:02,395 INFO:biomolecule.py:1088:repair_heavy:Added atom OXT to residue SER D 47 at coordinates 13.441, 17.693, 81.517
+2026-12-11 21:06:02,395 INFO:main.py:671:non_trivial:Updating disulfide bridges.
+2026-12-11 21:06:02,396 INFO:main.py:674:non_trivial:Debumping biomolecule.
+2026-12-11 21:06:02,483 INFO:main.py:699:non_trivial:Adding hydrogens to biomolecule.
+2026-12-11 21:06:02,729 INFO:main.py:702:non_trivial:Debumping biomolecule (again).
+2026-12-11 21:06:02,981 WARNING:debump.py:179:debump_biomolecule:WARNING: Unable to debump VAL C 64
+2026-12-11 21:06:04,424 WARNING:debump.py:179:debump_biomolecule:WARNING: Unable to debump LEU C 101
+2026-12-11 21:06:04,495 WARNING:debump.py:179:debump_biomolecule:WARNING: Unable to debump ASN C 181
+2026-12-11 21:06:04,539 INFO:main.py:704:non_trivial:Optimizing hydrogen bonds
+2026-12-11 21:06:05,261 INFO:main.py:716:non_trivial:Applying force field to biomolecule states.
+2026-12-11 21:06:05,267 INFO:main.py:763:non_trivial:Regenerating headers.
+2026-12-11 21:06:05,268 INFO:main.py:788:non_trivial:Regenerating PDB lines.
+2026-12-11 21:06:05,302 WARNING:main.py:345:print_pqr:Ignoring 391 header lines in output.
+2026-12-11 21:06:05,365 WARNING:main.py:397:print_pdb:Ignoring 391 header lines in output.

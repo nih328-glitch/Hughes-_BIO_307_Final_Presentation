@@ -1,0 +1,10 @@
+name: hbond-repro
+channels: [conda-forge]
+dependencies:
+  - python>=3.10
+  - numpy
+  - matplotlib
+  - biopython
+  - pip
+  - pip:
+      - pdb2pqr
